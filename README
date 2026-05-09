@@ -1,0 +1,149 @@
+# Next Word Prediction using LSTM
+
+This project is a Deep Learning NLP application that predicts the next word in a sentence using an LSTM (Long Short-Term Memory) neural network built with TensorFlow and Streamlit.
+
+---
+
+# Features
+
+- NLP based next word prediction
+- LSTM Deep Learning model
+- TensorFlow & Keras implementation
+- Streamlit web application
+- Trained using Shakespeare Hamlet dataset
+- Interactive UI for prediction
+
+---
+
+# Technologies Used
+
+- Python
+- TensorFlow
+- Keras
+- Streamlit
+- NumPy
+- NLTK
+- Scikit-learn
+
+---
+
+# Project Structure
+
+```bash
+rnn/
+│
+├── app.py
+├── data.py
+├── requirements.txt
+├── hamlet.txt
+├── next_word_lstm.keras
+├── tokenizer.pickle
+└── README.md
+```
+
+---
+
+# Installation
+
+## Clone Repository
+
+```bash
+git clone <your-github-repo-url>
+cd rnn
+```
+
+---
+
+# Create Virtual Environment
+
+```bash
+py -3.10 -m venv venv
+```
+
+---
+
+# Activate Environment
+
+## Windows
+
+```bash
+venv\Scripts\activate
+```
+
+---
+
+# Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# Train Model
+
+```bash
+python data.py
+```
+
+This will:
+- preprocess dataset
+- train LSTM model
+- save model
+- save tokenizer
+
+---
+
+# Run Streamlit App
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# Dataset
+
+The model is trained using:
+
+- Shakespeare Hamlet dataset
+- NLTK Gutenberg Corpus
+
+---
+
+# Model Architecture
+
+- Embedding Layer
+- LSTM Layer
+- Dropout Layer
+- Dense Output Layer
+
+---
+
+# Example Input
+
+```text
+To be or not to
+```
+
+## Example Output
+
+```text
+be
+```
+
+---
+
+# Future Improvements
+
+- Better text generation
+- Larger dataset training
+- Transformer models
+- Improved UI
+- Model deployment
+
+---
+
+# Author
+
+Bheem Sagar
